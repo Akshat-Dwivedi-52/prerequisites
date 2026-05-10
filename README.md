@@ -2,7 +2,7 @@
 
   > At minimum, achieve an **intermediate level of expertise** in these areas.
 
-## 1.1 Core Tools 🛠️
+### 1.1 Core Tools 🛠️
 
   > Learn these side-by-side. Most of them are straightforward but extremely important.
 
@@ -23,19 +23,19 @@
 
 
 ---
-## 1.2 Next.js ⚡
+### 1.2 Next.js ⚡
 
 - `Full Course`
 - [https://www.youtube.com/watch?v=I1V9YWqRIeI](https://www.youtube.com/watch?v=I1V9YWqRIeI)
 
 ---
-## 1.3 TypeScript 📘
+### 1.3 TypeScript 📘
 
 - `Full Course`
 - [https://www.youtube.com/watch?v=lVzb6pmel_E](https://www.youtube.com/watch?v=lVzb6pmel_E)
 
 ---
-## 1.4 Python 🐍
+### 1.4 Python 🐍
 
 > Choose whichever teaching style you prefer.
 
@@ -46,7 +46,7 @@
 	   - [https://www.youtube.com/watch?v=UrsmFxEIp5k](https://www.youtube.com/watch?v=UrsmFxEIp5k)
 
   
-### Important Python Practices
+#### Important Python Practices
 
 - Instead of `pip`, use `uv`
 	- Faster
@@ -65,7 +65,7 @@
 
 # 2. Advanced Topics
 
-## 2.1 Rust 🦀
+### 2.1 Rust 🦀
 
 >Rust can only be mastered through ruthless practice.
 
@@ -73,40 +73,40 @@
 2. `Part 2` - [https://www.youtube.com/watch?v=joCFbTJt0o0](https://www.youtube.com/watch?v=joCFbTJt0o0)
 
 ---
-## 2.2 Docker 🐳
+### 2.2 Docker 🐳
 
-### Recommended Resources
+#### Recommended Resources
 
 1. [Docker in ~40 Minutes](https://www.youtube.com/watch?v=AK2qkVzLnVE)
 2. [100+ Docker Concepts You Need to Know ~8 Minutes](https://youtu.be/rIrNIzy6U_g?si=6VjYa3lkyb-hyEMJ)
 3. [How to Deploy Docker on Cloud ~25 Minutes](https://youtu.be/oE2pbAKh0Zg?si=RhU4ZCDMB3ugqpl5)
   
 ---
-## 2.3 Kubernetes ☸️
+### 2.3 Kubernetes ☸️
 
-### Recommended Resource
+#### Recommended Resource
 
   1. [Give Me 30 Mins, I'll Make Kubernetes Click Forever](https://youtu.be/KeCe5PmlPDA?si=uOJNa9ZJ5IIh8ACs)
 
 ---
-## 2.4 Backend from First Principles 🧠
+### 2.4 Backend from First Principles 🧠
 
 - [https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1)
 
 
 ---
-## 2.5 System Design 🌐
+### 2.5 System Design 🌐
 
-### APIs, Databases, Caching, CDNs, Load Balancing, etc.
+#### APIs, Databases, Caching, CDNs, Load Balancing, etc.
 
 - `~2 Hours`
 - `Architecture + Explanation`
 - [https://youtu.be/adOkTjIIDnk?si=ssXGKqACv1uEEVRp](https://youtu.be/adOkTjIIDnk?si=ssXGKqACv1uEEVRp)
 
 ---
-## 2.6 Advanced Node.js Backend Engineering ⚙️
+### 2.6 Advanced Node.js Backend Engineering ⚙️
 
-### Includes:
+#### Includes:
 
 - Microservices
 - Redis
@@ -118,11 +118,11 @@
 - [https://youtu.be/_f7h6xQXiLA?si=IPSHityPYESQwUGU](https://youtu.be/_f7h6xQXiLA?si=IPSHityPYESQwUGU)
 
 ---
-## 2.7 Scalability Engineering 🚀
+### 2.7 Scalability Engineering 🚀
 
-### “Let’s Handle 1 Million Requests per Second”
+#### “Let’s Handle 1 Million Requests per Second”
 
-### Includes:
+#### Includes:
 
 - Architecture
 - Coding
@@ -137,21 +137,21 @@
 
 # 3. AI Engineering Specifics 🤖
 
-## Core Concepts
+### Core Concepts
 
 - Prompt Caching
 - Context Caching
 - Batch Processing
 
 ---
-## Embeddings & Retrieval
+### Embeddings & Retrieval
 
 - Vector Embeddings
 - Vector Databases
 - RAG Architectures
 
 ---
-## Inference Systems
+### Inference Systems
 
 - Standard Inference
 - Flex Inference
@@ -159,7 +159,7 @@
 - Priority Inference
 
 ---
-## AI Architectures
+### AI Architectures
 
 - Agent Architectures
 - RAG Pipelines
@@ -168,9 +168,9 @@
   
 ---
 
-## Recommended Documentation 📚
+### Recommended Documentation 📚
 
-### Google AI Docs
+#### Google AI Docs
 
 - [https://ai.google.dev/gemini-api/docs/](https://ai.google.dev/gemini-api/docs/)
 
