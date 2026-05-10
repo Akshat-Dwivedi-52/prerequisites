@@ -31,8 +31,13 @@
 ---
 ### 1.3 TypeScript 📘
 
-- `Full Course`
-- [https://www.youtube.com/watch?v=lVzb6pmel_E](https://www.youtube.com/watch?v=lVzb6pmel_E)
+> Choose whichever teaching style you prefer.
+
+1. `Sheriyans AI School`
+    - https://www.youtube.com/watch?v=lVzb6pmel_E
+
+2. `Chai aur Code`
+    - https://www.youtube.com/watch?v=kvP6hDXWy88
 
 ---
 ### 1.4 Python 🐍
