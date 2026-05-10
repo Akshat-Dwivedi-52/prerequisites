@@ -40,10 +40,10 @@
 > Choose whichever teaching style you prefer.
 
 1. `Sheriyans AI School`
-     - [https://www.youtube.com/watch?v=_aWbUudZ5Yo](https://www.youtube.com/watch?v=_aWbUudZ5Yo)
+    - [https://www.youtube.com/watch?v=_aWbUudZ5Yo](https://www.youtube.com/watch?v=_aWbUudZ5Yo)
 
 2. `Code With Harry`
-	   - [https://www.youtube.com/watch?v=UrsmFxEIp5k](https://www.youtube.com/watch?v=UrsmFxEIp5k)
+	- [https://www.youtube.com/watch?v=UrsmFxEIp5k](https://www.youtube.com/watch?v=UrsmFxEIp5k)
 
   
 #### Important Python Practices
